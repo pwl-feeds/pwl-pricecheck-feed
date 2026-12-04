@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories]]></Category>
+    <ProductName><![CDATA[RECEIPT bOOKS]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61247592726814</ShopSKU>
+    <Description><![CDATA[These are custom made from scratch with your information]]></Description>
+    <Price>250.00</Price>
+    <SalePrice>250.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/receipt-books?variant=61247592726814</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_b64f95f2.jpg?v=1796324371</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories]]></Category>
+    <ProductName><![CDATA[Bottle Stickers]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61247556747550</ShopSKU>
+    <Description><![CDATA[These are printed to your liking.]]></Description>
+    <Price>3.00</Price>
+    <SalePrice>3.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/bottle-stickers?variant=61247556747550</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_eb87962e.jpg?v=1796324184</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Camera Accessories > Bags & Straps]]></Category>
     <ProductName><![CDATA[DJI Mic 2 Wireless Microphone System 2 Transmitters + Receiver + Charging Case]]></ProductName>
     <Manufacturer><![CDATA[DJI]]></Manufacturer>
