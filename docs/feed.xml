@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
+    <ProductName><![CDATA[Canon EF 24-70mm f/2.8 L II USM Lens (Used)]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61369162072350</ShopSKU>
+    <Description><![CDATA[Canon EF 24-70mm f/2.8 L II USM Lens Condition : Used only few time, in excellent condition,the picture listed is the actual lens Warranty: 6 months Included: Canon lens 24-70mm f2.8 II, Front and back cover. Description One of the joys of photography is using your camera to tell the stories of everyday life. There is beauty in the simplest of subjects – reflections in a shop window or someone you pass in the street. And once you start looking for these shots, you’ll see them everywhere. Feature]]></Description>
+    <Price>18600.00</Price>
+    <SalePrice>18600.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-ef-24-70mm-f-2-8-l-ii-usm-lens?variant=61369162072350</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/9A9BC825-3A63-4F97-8BA7-E762529259C9.avif?v=1796846582</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
+    <ProductName><![CDATA[Canon EF 70-200mm f/2.8L IS III USM (NEW)]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61366417162526</ShopSKU>
+    <Description><![CDATA[Key Features EF-Mount Lens/Full-Frame Format Aperture Range: f/2.8 to f/32 One Fluorite Element & Five UD Elements Air Sphere Coating Ring-Type Ultrasonic Motor AF System Optical Image Stabilizer Internal Focus, Focus Range Limiter Weather-Sealed Design, Fluorine Coating Detachable, Rotatable Tripod Collar Rounded 8-Blade Diaphragm One of the most versatile lenses available, the EF 70-200mm f/2.8L IS III USM from Canon is an L-series telephoto zoom distinguished by its bright design and advanced]]></Description>
+    <Price>37500.00</Price>
+    <SalePrice>37500.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-ef-70-200mm-f-2-8l-is-iii-usm-new?variant=61366417162526</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/1BADC9A3-1873-4233-94CB-32BE78DBB86D.avif?v=1796837446</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Camera Accessories > Bags & Straps]]></Category>
     <ProductName><![CDATA[Neewer Travel Camera Backpack Bag 30x14x37cm Grey]]></ProductName>
     <Manufacturer><![CDATA[Neewer]]></Manufacturer>
@@ -5982,7 +6028,7 @@
   </Offer>
   <Offer>
     <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
-    <ProductName><![CDATA[Sigma 150-500mm f/5-6.3 DG APO AF HSM OS Lens for Canon(Refurbished 98% New)]]></ProductName>
+    <ProductName><![CDATA[Sigma 150-500mm f/5-6.3 DG APO AF HSM OS Lens for Canon(98% New) (Used)]]></ProductName>
     <Manufacturer><![CDATA[Sigma]]></Manufacturer>
     <ModelNumber><![CDATA[150-500mm f/5-6.3 DG APO AF HSM OS]]></ModelNumber>
     <UPC>0</UPC>
@@ -5993,13 +6039,13 @@
     <SalePrice>9500.00</SalePrice>
     <ProductURL>https://photoworldlab.co.za/products/sigma-150-500mm-f-5-6-3-dg-apo-af-hsm-os-lens-for-canonpre-owned?variant=59520796983582</ProductURL>
     <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/rn-image_picker_lib_temp_7c70a772-43c3-42e4-8426-5cfdcb18e316.jpg?v=1782792195</ImageURL>
-    <Notes><![CDATA[Refurbished]]></Notes>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
     <StockAvailability>In Stock</StockAvailability>
     <StockLevel>5</StockLevel>
     <Attributes>
       <Attribute>
         <Name>Condition</Name>
-        <Value>Refurbished</Value>
+        <Value>Used</Value>
       </Attribute>
     </Attributes>
   </Offer>
@@ -7738,7 +7784,7 @@
     <ShopSKU>51819630526750</ShopSKU>
     <Description><![CDATA[The ATEM Mini Pro from Blackmagic Design is a four-input, live production switcher with an integrated control panel designed for multi-camera live streaming up to HD video to the internet or broadcast applications from gaming consoles, corporate computer streams, or HD cameras. Along with the software control update, the Mini Pro builds on the Mini with features such as live stream data rate and status information, a built-in hardware encoder, simultaneous recording to USB drives, drive hot swap]]></Description>
     <Price>10000.00</Price>
-    <SalePrice>7999.99</SalePrice>
+    <SalePrice>8550.00</SalePrice>
     <ProductURL>https://photoworldlab.co.za/products/blackmagic-design-atem-mini-pro-iso-hdmi-live-stream?variant=51819630526750</ProductURL>
     <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/rn-image_picker_lib_temp_db3eb7f8-640b-4664-b88c-3dc7f445f50c.png?v=1778071199</ImageURL>
     <Notes><![CDATA[]]></Notes>
@@ -7922,7 +7968,7 @@
     <ShopSKU>51816886894878</ShopSKU>
     <Description><![CDATA[Item information Condition: Pre-owned Brand: Sony Condition: Excellent ( Rated 9/10) Model; Sony Alpha A7SIII Megapixels: 12.1MP Lens included; NO Warranty:1 Year from Photo World Lab South Africa]]></Description>
     <Price>42500.00</Price>
-    <SalePrice>41999.99</SalePrice>
+    <SalePrice>39900.00</SalePrice>
     <ProductURL>https://photoworldlab.co.za/products/sony-alpha-a7s-iii-mirrorless-camera-body-only?variant=51816886894878</ProductURL>
     <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/rn-image_picker_lib_temp_f96133d0-67ed-4a6c-aa8c-52fac73b517b.png?v=1777978623</ImageURL>
     <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
@@ -9187,7 +9233,7 @@
     <ShopSKU>50756534042910</ShopSKU>
     <Description><![CDATA[Focal Length 50mm Aperture Maximum: f/1.8 Minimum: f/22 Lens Mount Canon EF Lens Format Coverage Full-Frame Angle of View 46° Minimum Focus Distance 13.78" / 35 cm Magnification 1:4.7 Macro Reproduction Ratio 0.21x Magnification Optical Design 6 Elements in 5 Groups Aperture/Iris Blades 7, Rounded Focus Type Autofocus Image Stabilization No Filter Size 49 mm (Front) Dimensions ø: 2.72 x L: 1.54" / ø: 69.2 x L: 39.2 mm Weight 5.64 oz / 160 g Packaging Info Package Weight 0.595 lb Box Dimensions (]]></Description>
     <Price>2900.00</Price>
-    <SalePrice>2750.00</SalePrice>
+    <SalePrice>2850.00</SalePrice>
     <ProductURL>https://photoworldlab.co.za/products/canon-ef-50mm-f-1-8-stm-lens-new?variant=50756534042910</ProductURL>
     <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/50MM1.jpg?v=1775248316</ImageURL>
     <Notes><![CDATA[]]></Notes>
