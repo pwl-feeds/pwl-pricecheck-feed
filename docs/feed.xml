@@ -1,6 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories > Batteries & Chargers]]></Category>
+    <ProductName><![CDATA[Dynacore DS-U95B Li-Ion Battery (Sony BP-U Series)]]></ProductName>
+    <Manufacturer><![CDATA[Sony]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61418059596062</ShopSKU>
+    <Description><![CDATA[Product Highlights 14.8V, 95Wh Li-ion DV battery Compatible with SONY PMW-Z190/Z280, EX1/3/F3/100/200, FS5/FS7 Build-in D-tap DC Output Socket & 5V/2A USB Socket]]></Description>
+    <Price>4990.00</Price>
+    <SalePrice>4990.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/dynacore-ds-u95b-li-ion-battery-sony-bp-u-series?variant=61418059596062</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/images_4.jpg?v=1797040838</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Cables & Adapters]]></Category>
+    <ProductName><![CDATA[DTECH 8K Optical Fiber HDMI Cable – 50m]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61417444507934</ShopSKU>
+    <Description><![CDATA[DTECH 8K Optical Fiber HDMI Cable – 50m]]></Description>
+    <Price>1375.00</Price>
+    <SalePrice>1375.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/dtech-8k-optical-fiber-hdmi-cable-50m?variant=61417444507934</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/HDMCABFIB50M8K.png?v=1797039791</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories > Tripods & Supports]]></Category>
+    <ProductName><![CDATA[Kingjoy VT-3500 Tripod Stand]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61417408463134</ShopSKU>
+    <Description><![CDATA[Kingjoy VT-3500 Tripod Stand]]></Description>
+    <Price>5850.00</Price>
+    <SalePrice>5850.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/kingjoy-vt-3500-tripod-stand?variant=61417408463134</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/BGCDC_9d2bfacf-f89b-4886-9fbd-1d7043ca9e8e.avif?v=1797039614</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Video Equipment]]></Category>
+    <ProductName><![CDATA[OSEE GOSTREAM M2 DUAL 4K USB 3.0 HDMI CAPTURE CARD]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61417240330526</ShopSKU>
+    <Description><![CDATA[OSEE GOSTREAM M2 DUAL 4K USB 3.0 HDMI CAPTURE CARD]]></Description>
+    <Price>3750.00</Price>
+    <SalePrice>3750.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/osee-gostream-m2-dual-4k-usb-3-0-hdmi-capture-card?variant=61417240330526</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/shopping_-_2026-12-12T031411.542.webp?v=1797038828</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories]]></Category>
+    <ProductName><![CDATA[OSEE GOSTREAM DECK KIT]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61417160179998</ShopSKU>
+    <Description><![CDATA[OSEE GoStream Deck Kit]]></Description>
+    <Price>19650.00</Price>
+    <SalePrice>19650.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/osee-gostream-deck-kit?variant=61417160179998</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/shopping_-_2026-12-12T032036.037.webp?v=1797038479</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Digital Cameras]]></Category>
     <ProductName><![CDATA[Canon EOS 5D Mark IV DSLR Camera (Body Only) New in box]]></ProductName>
     <Manufacturer><![CDATA[Canon]]></Manufacturer>
