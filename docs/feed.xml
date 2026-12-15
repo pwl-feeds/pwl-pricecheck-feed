@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Lighting & Studio > Flashes]]></Category>
+    <ProductName><![CDATA[Canon Speedlite 430EX II Camera Flash]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61465066766622</ShopSKU>
+    <Description><![CDATA[Compact body for space efficiency and style. Zoom flash head covers a range of 24-105mm; maximum guide number 141ft./43m at ISO 100. Convenient controls include a built-in Catch light Panel to help enhance the subject's facial expression, Dot-matrix LCD and Multi Dial that help provide smooth operation and use. Imported from USA (Sizes & Specifications are based on the USA Market) . Description:Canon 430EXII Speedlite Flash Condition: new Warranty: 1 year]]></Description>
+    <Price>3450.00</Price>
+    <SalePrice>3450.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-speedlite-430ex-ii-camera-flash?variant=61465066766622</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_fb49905f-9933-482c-806b-d6be9806005a.avif?v=1797295227</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Digital Cameras]]></Category>
+    <ProductName><![CDATA[Canon Camera 80D with 18-55mm Lens (Used)]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61465024364830</ShopSKU>
+    <Description><![CDATA[Canon 80D + 18-55mm lens 24.2MP APS-C CMOS Sensor DIGIC 6 Image Processor 3.0" 1.04m-Dot Vari-Angle Touchscreen Full HD 1080p Video Recording at 60 fps 45-Point All Cross-Type AF System Dual Pixel CMOS AF Expanded ISO 25600, Up to 7 fps Shooting Built-In Wi-Fi with NFC RGB+IR 7560-Pixel Metering Sensor Characterized by versatile imaging specs, the Canon EOS 80D further clarifies itself using a pair of robust focusing systems and an intuitive design. Featuring a 24.2MP APS-C CMOS sensor and DIGIC]]></Description>
+    <Price>9970.00</Price>
+    <SalePrice>9970.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-camera-80d-with-18-55mm-lens-used?variant=61465024364830</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_7038721d-3c43-424f-897d-81118fb49e73.avif?v=1797294693</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Camera Accessories > Batteries & Chargers]]></Category>
     <ProductName><![CDATA[Dynacore DS-U95B Li-Ion Battery (Sony BP-U Series)]]></ProductName>
     <Manufacturer><![CDATA[Sony]]></Manufacturer>
