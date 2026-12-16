@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camcorders]]></Category>
+    <ProductName><![CDATA[Sony HXR-NX3 NXCAM Professional Camcorder NEW (Used)]]></ProductName>
+    <Manufacturer><![CDATA[Sony]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61417034776862</ShopSKU>
+    <Description><![CDATA[Category: Video Cameras & Recorders Condition: New in Box Availability: 1 In Stock Product Description: Capture stunning Full HD 1920×1080 video with this professional camcorder featuring a 1/2.8” Exmor R CMOS sensor for exceptional low-light performance. Equipped with a versatile G Lens offering 20x optical zoom (29.5–590mm equivalent), dual XLR inputs, and manual audio controls, it’s perfect for news gathering, event coverage, and documentaries. The camcorder includes a 3.5” OLED touchscreen,]]></Description>
+    <Price>38999.00</Price>
+    <SalePrice>38999.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/sony-hxr-nx3-nxcam-professional-camcorder-pre-owned-copy?variant=61417034776862</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/sony_hxr_nx3b_hxr_nx3_camcorder_refurbished_1490021126_1320843.jpg?v=1759717112</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Computers > Laptops]]></Category>
+    <ProductName><![CDATA[HP 15S CORE I7 LAPTOP A73TLEA]]></ProductName>
+    <Manufacturer><![CDATA[Photo World Lab]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61465304498462</ShopSKU>
+    <Description><![CDATA[Key features Specifications • Intel Core i7-1355U • 16GB RAM DDR4-3200 MHz • 512GB PCIe M.2 SSD • 15.6 diagonal FHD(1920 x 108 • Windows 11 Home • 1 year warranty • 3 yr wrty reg online Built to keep you connected to everyone Made for collaboration with a HP True Vision Camera [ 3 ] with a privacy door, dual mics, and advanced noise-reduction.]]></Description>
+    <Price>15780.00</Price>
+    <SalePrice>15780.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/hp-15s-core-i7-laptop-a73tlea?variant=61465304498462</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/Default-Thumbnail-Default-WF-null_1.jpg?v=1797296865</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Lighting & Studio > Flashes]]></Category>
     <ProductName><![CDATA[Canon Speedlite 430EX II Camera Flash]]></ProductName>
     <Manufacturer><![CDATA[Canon]]></Manufacturer>
@@ -3562,6 +3608,29 @@
       <Attribute>
         <Name>Condition</Name>
         <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
+    <ProductName><![CDATA[Canon RF 70-200mm f/2.8L IS USM Lens (used)]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[RF 70-200mm f/2.8L IS USM]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>59874564407582</ShopSKU>
+    <Description><![CDATA[Offering versatility and long reach in a notably sleek form factor, the Canon RF 70-200mm f/2.8L IS USM is a flexible telephoto zoom characterized by its bright design and advanced optics. The constant f/2.8 maximum aperture suits working in difficult lighting conditions and also enables greater control over depth of field. A sophisticated optical design comprises a series of specialized elements, which help to suppress a variety of aberrations throughout the zoom range for well-controlled image]]></Description>
+    <Price>34900.00</Price>
+    <SalePrice>34900.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-rf-70-200mm-f-2-8l-is-usm-lens-used?variant=59874564407582</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/canon-rf-70-200mm-f2-8l-is-usm-lens-side_194080a7-c723-4feb-9a7b-a48f01be6611.webp?v=1788286616</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
       </Attribute>
     </Attributes>
   </Offer>
@@ -8841,8 +8910,8 @@
     <EAN>0</EAN>
     <ShopSKU>50769590092062</ShopSKU>
     <Description><![CDATA[Professional Build: The VT-1600 is designed with professional videographers and filmmakers in mind, featuring a sturdy and durable construction to ensure stability during video shoots. Fluid Head: Similar to other professional tripods, the VT-1600 is likely equipped with a fluid head that enables smooth panning and tilting movements for capturing high-quality video footage. Adjustable Height: The tripod's legs are adjustable to accommodate various shooting heights and angles, providing flexibili]]></Description>
-    <Price>2000.00</Price>
-    <SalePrice>2000.00</SalePrice>
+    <Price>2200.00</Price>
+    <SalePrice>2200.00</SalePrice>
     <ProductURL>https://photoworldlab.co.za/products/kingjoy-vt1600-tripod-stand?variant=50769590092062</ProductURL>
     <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/vt1600.jpg?v=1775685822</ImageURL>
     <Notes><![CDATA[]]></Notes>
