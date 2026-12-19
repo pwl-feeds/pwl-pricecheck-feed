@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
+    <ProductName><![CDATA[Tamron SP 150-600mm f/5-6.3 Di VC USD G2 Lens for Nikon (Used)]]></ProductName>
+    <Manufacturer><![CDATA[Tamron]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61549979500830</ShopSKU>
+    <Description><![CDATA[Tamron SP 150-600mm f/5-6.3 Di VC USD G2 Lens for Nikon (Used)]]></Description>
+    <Price>11500.00</Price>
+    <SalePrice>11500.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/tamron-sp-150-600mm-f-5-6-3-di-vc-usd-g2-lens-for-nikon-used?variant=61549979500830</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/tamron_150-600mm_lens_for_canon-zoom.avif?v=1797587681</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
+    <ProductName><![CDATA[Used: Tamron SP 150-600mm f/5-6.3 Di VC USD Lens for Nikon]]></ProductName>
+    <Manufacturer><![CDATA[Tamron]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61549970981150</ShopSKU>
+    <Description><![CDATA[Condition: very neat with no scratch marks Brand: Tamron Type: Zoom Lens Mount: Nikon Mount]]></Description>
+    <Price>10950.00</Price>
+    <SalePrice>10950.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/used-tamron-sp-150-600mm-f-5-6-3-di-vc-usd-lens-for-nikon?variant=61549970981150</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/tamron_150-600mm_lens_for_canon-zoom.avif?v=1797587681</ImageURL>
+    <Notes><![CDATA[SecondHand - pre-owned product]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>Used</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Camcorders]]></Category>
     <ProductName><![CDATA[Sony HXR-NX3 NXCAM Professional Camcorder NEW (Used)]]></ProductName>
     <Manufacturer><![CDATA[Sony]]></Manufacturer>
