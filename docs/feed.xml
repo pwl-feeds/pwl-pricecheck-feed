@@ -1,6 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Offers>
   <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories > Lens Accessories]]></Category>
+    <ProductName><![CDATA[Canon EF Rubber Eyecup (Canon eyepiece Rubber)]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61761347158302</ShopSKU>
+    <Description><![CDATA[Canon EF Rubber Eyecup]]></Description>
+    <Price>100.00</Price>
+    <SalePrice>100.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-ef-rubber-eyecup-canon-eyepiece-rubber?variant=61761347158302</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_0d3b54b8-8aa0-4f10-bbe1-ccd7b007f2e1.avif?v=1798196804</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Camera Accessories > Lens Accessories]]></Category>
+    <ProductName><![CDATA[Nikon dslr Rubber Eyecup (Nikon eyepiece Rubber)]]></ProductName>
+    <Manufacturer><![CDATA[Nikon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61761325433118</ShopSKU>
+    <Description><![CDATA[Nikon dslr Rubber Eyecup (Nikon eyepiece Rubber)]]></Description>
+    <Price>95.00</Price>
+    <SalePrice>95.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/nikon-dslr-rubber-eyecup-nikon-eyepiece-rubber?variant=61761325433118</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/image_bc7967bc-0453-4a7f-9d90-12e4d7d03363.avif?v=1798196747</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
+    <Category><![CDATA[Electronics > Photography > Digital Cameras]]></Category>
+    <ProductName><![CDATA[Canon EOS C100 Cinema Camera w/Canon 24-70mm & 70-200mm Lens Bundle]]></ProductName>
+    <Manufacturer><![CDATA[Canon]]></Manufacturer>
+    <ModelNumber><![CDATA[]]></ModelNumber>
+    <UPC>0</UPC>
+    <EAN>0</EAN>
+    <ShopSKU>61761300070686</ShopSKU>
+    <Description><![CDATA[Super 35mm 8.3MP CMOS Sensor EF Lens Mount with EF Contacts HDMI Outputs a Non-Compression Signal Dual SDHC/SDXC Memory Card Slots ISO 320 and up to ISO 20000 Wide DR and Canon Log Gamma Reduced Rolling Shutter Skews Built-in ND Filters with Manual Controls Two XLR Audio Connectors Peripheral Illumination Correction]]></Description>
+    <Price>28590.00</Price>
+    <SalePrice>28590.00</SalePrice>
+    <ProductURL>https://photoworldlab.co.za/products/canon-eos-c100-cinema-camera-w-canon-24-70mm-70-200mm-lens-bundle?variant=61761300070686</ProductURL>
+    <ImageURL>https://cdn.shopify.com/s/files/1/0956/2036/6622/files/shopping_-_2026-12-25T125431.685.webp?v=1798196244</ImageURL>
+    <Notes><![CDATA[]]></Notes>
+    <StockAvailability>In Stock</StockAvailability>
+    <StockLevel>5</StockLevel>
+    <Attributes>
+      <Attribute>
+        <Name>Condition</Name>
+        <Value>New</Value>
+      </Attribute>
+    </Attributes>
+  </Offer>
+  <Offer>
     <Category><![CDATA[Electronics > Photography > Camera Lenses]]></Category>
     <ProductName><![CDATA[Canon RF 70-200mm f/2.8L IS USM Lens]]></ProductName>
     <Manufacturer><![CDATA[Canon]]></Manufacturer>
